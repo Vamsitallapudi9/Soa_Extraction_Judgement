@@ -1,0 +1,150 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-06 10:37:32",
+    "judge_model": "claude-opus-4-6",
+    "project_id": "prj-studycentral-b06ec571-dev",
+    "location": "us-east5",
+    "markdown_source": "aasthma_az.md",
+    "json_source": "aasthma_az_compact_matrix.json"
+  },
+  "validation_result": {
+    "overall_score": 82,
+    "assessment": "The extraction captures all 22 activities and 6 visits from the Schedule of Activities with correct structure and mostly accurate visit alignment. However, the AQLQ(S)+12 visit mapping has a clinically significant error (marked at all 6 visits when the SoA and protocol text indicate a more selective schedule), and the section reference numbering is inconsistent with the source document.",
+    "structure_check": {
+      "status": "PASS",
+      "issues": [
+        {
+          "description": "The JSON is well-formed with 6 visits matching the SoA table, 22 assessments, and a 22x6 matrix. Visit count matches matrix column count. All required fields are present and internally consistent.",
+          "criticality": "MINOR"
+        },
+        {
+          "description": "The section references for ACQ-5 and AQLQ(S)+12 cite 'Section 8.1.5.1' and 'Section 8.1.5.2' respectively, but the actual protocol sections are 8.1.6.1 and 8.1.6.2. The JSON acknowledges this mismatch in the referenced_source_text field by noting 'Section 8.1.5.1 not found... Closest match is Section 8.1.6.1', which is transparent but the section_references field itself still contains the incorrect number from the SoA table.",
+          "criticality": "MINOR"
+        },
+        {
+          "description": "The SoA table in the source references 'Sections 5.2.1 and 5.2.2.2' for inclusion/exclusion criteria, but the JSON lists 'Section 5.2.1' and 'Section 5.2.2'. The source table itself says '5.2.2.2' which appears to be a typo in the original document (the actual section is 5.2.2). The JSON's correction is reasonable.",
+          "criticality": "MINOR"
+        }
+      ]
+    },
+    "coverage_check": {
+      "missing_activities": [],
+      "extra_activities": []
+    },
+    "visit_alignment_errors": [
+      {
+        "activity": "AQLQ(S)+12 (a12)",
+        "description": "The SoA table shows X marks at all 6 visits (V0 through V5), and the JSON correctly reflects this with [1,1,1,1,1,1]. However, the protocol body text in Section 8.1.6.2 explicitly states 'AQLQ(S)+12 must be completed by the subject at weeks of 0, 24 and 48' — meaning only V1, V3, and V5. There is a discrepancy between the SoA table and the protocol text. The JSON follows the SoA table, which is the primary source for this extraction, but this inconsistency should be flagged. The SoA table clearly shows X at all visits, so the JSON is technically correct per the table, but the protocol text contradicts this for V0, V2, and V4.",
+        "criticality": "MAJOR"
+      },
+      {
+        "activity": "Inhale skill score for patient (a16)",
+        "description": "The SoA table shows no X at V0 and X at V1, V2, V3, V5 (not V4). The JSON correctly captures [0,1,1,1,0,1]. This is correct.",
+        "criticality": "MINOR"
+      }
+    ],
+    "symbol_interpretation_errors": [
+      {
+        "activity": "Informed consent (a1)",
+        "description": "SoA shows X only at V0. JSON shows [1,0,0,0,0,0]. Correct — 1 X mark matches.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "ACQ-5 (a11)",
+        "description": "SoA shows X at all 6 visits (V0-V5). JSON shows [1,1,1,1,1,1]. Correct — 6 X marks match.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "AQLQ(S)+12 (a12)",
+        "description": "SoA table shows X at all 6 visits (V0-V5). JSON shows [1,1,1,1,1,1]. This matches the table. However, as noted in visit alignment, the protocol text says only weeks 0, 24, and 48. The JSON follows the table which is the correct approach for SoA extraction, but the discrepancy is notable.",
+        "criticality": "MAJOR"
+      },
+      {
+        "activity": "PFT (a13)",
+        "description": "SoA shows X at V0 and V5 only. JSON shows [1,0,0,0,0,1]. Correct — 2 X marks match.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "MARS-A questionnaire (a14)",
+        "description": "SoA shows X at V0, V2, V3, V5 (not V1 or V4). JSON shows [1,0,1,1,0,1]. Correct — 4 X marks match.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "Patient's expectation for asthma treatment (a17)",
+        "description": "SoA shows X at V0, V2, V3, V5 (not V1 or V4). JSON shows [1,0,1,1,0,1]. Correct — 4 X marks match.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "Questionnaire for Asthma Patients during COVID-19 (a21)",
+        "description": "SoA shows X only at V0. JSON shows [1,0,0,0,0,0]. Correct — 1 X mark matches. Note: footnote i clarifies this is conditional on COVID-19 infection and can be answered once per new infection, but the table placement at V0 is correctly captured.",
+        "criticality": "MINOR"
+      }
+    ],
+    "semantic_mismatches": [
+      {
+        "activity_id": "a11",
+        "name_in_markdown": "ACQ-5",
+        "name_in_json": "ACQ-5",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a12",
+        "name_in_markdown": "AQLQ(S)+12",
+        "name_in_json": "AQLQ(S)+12",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a16",
+        "name_in_markdown": "Inhale skill score for patient",
+        "name_in_json": "Inhale skill score for patient",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a22",
+        "name_in_markdown": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction",
+        "name_in_json": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a18",
+        "name_in_markdown": "Laboratory assessments within prior 3 months (if available in medical records) h",
+        "name_in_json": "Laboratory assessments within prior 3 months (if available in medical records)",
+        "criticality": "ACCEPTABLE"
+      }
+    ],
+    "summary": "The JSON extraction is a solid representation of the Schedule of Activities table. All 22 activities and 6 visits are captured with correct names, footnotes, and section references. The visit-by-visit matrix is accurate for 21 of 22 activities when compared against the SoA table. The main concern is the AQLQ(S)+12 assessment: while the JSON correctly follows the SoA table (X at all 6 visits), the protocol body text explicitly limits this to weeks 0, 24, and 48 only — creating a protocol-internal inconsistency that the extraction does not resolve or flag. The section reference numbering discrepancy (8.1.5.x vs 8.1.6.x) is transparently handled. Overall, this extraction would be usable for clinical operations with a note about the AQLQ(S)+12 schedule discrepancy.",
+    "score_explanation": {
+      "score_calculation": "100 - 10 (AQLQ(S)+12 protocol text vs SoA table discrepancy not resolved — potential for incorrect visit scheduling of a key PRO endpoint) - 3 (section reference numbering inconsistency) - 5 (optional field not used for conditional assessments like COVID-19 questionnaire and lab assessments marked 'if available') = 82",
+      "rubric_criteria_applied": [
+        {
+          "criteria": "Visit timing ambiguity for efficacy assessment",
+          "points_deducted": 10,
+          "reason": "AQLQ(S)+12 is a key secondary PRO endpoint. The SoA table shows X at all 6 visits, but protocol Section 8.1.6.2 explicitly states it should be completed at weeks 0, 24, and 48 only. The JSON follows the table (which is the correct extraction approach), but does not flag or annotate this discrepancy. Sites could perform the assessment at wrong visits (V0, V2, V4) based on this extraction, or miss it at the correct visits if they follow the protocol text instead."
+        },
+        {
+          "criteria": "Minor structural issues - section references",
+          "points_deducted": 3,
+          "reason": "Section references for ACQ-5 and AQLQ(S)+12 cite 8.1.5.1 and 8.1.5.2 (from the SoA table) but the actual protocol sections are 8.1.6.1 and 8.1.6.2. The JSON transparently notes this in referenced_source_text but the section_references field contains the incorrect numbers."
+        },
+        {
+          "criteria": "Optional field usage for conditional assessments",
+          "points_deducted": 5,
+          "reason": "The COVID-19 questionnaire (a21) is conditional — only for patients with COVID-19 infection per footnote i. It is marked optional=0 in the JSON. Similarly, laboratory assessments (a18) and PFT/BPT/PEF/FeNO (a19) are qualified as 'if available in medical records' but marked optional=0. These should arguably be marked optional=1 or have annotations explaining their conditional nature."
+        }
+      ],
+      "what_lowered_the_score": [
+        "AQLQ(S)+12 visit schedule discrepancy between SoA table and protocol text is not resolved or annotated, costing 10 points. This is a key PRO endpoint and incorrect scheduling could affect data quality.",
+        "Section reference numbering inconsistency (8.1.5.x vs 8.1.6.x) is a minor but real issue, costing 3 points.",
+        "Conditional assessments (COVID-19 questionnaire, lab assessments 'if available') are not properly flagged as optional/conditional, costing 5 points."
+      ],
+      "how_to_improve": [
+        "Add an annotation to AQLQ(S)+12 (a12) noting the discrepancy between the SoA table (all visits) and protocol text Section 8.1.6.2 (weeks 0, 24, 48 only). Consider adjusting the matrix to match the protocol text or flagging for sponsor clarification.",
+        "Correct section_references for ACQ-5 to 'Section 8.1.6.1' and AQLQ(S)+12 to 'Section 8.1.6.2' to match the actual protocol section numbers.",
+        "Mark COVID-19 questionnaire (a21) as optional=1 with annotation explaining it is conditional on COVID-19 infection status.",
+        "Mark laboratory assessments (a18) and PFT/BPT/PEF/FeNO (a19) as optional=1 or add annotations noting these are collected only 'if available in medical records'."
+      ],
+      "potential_score_if_fixed": 95,
+      "quick_summary": "The main fix needed is resolving the AQLQ(S)+12 visit schedule discrepancy and properly flagging conditional assessments as optional."
+    }
+  }
+}

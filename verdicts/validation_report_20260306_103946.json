@@ -1,0 +1,127 @@
+{
+  "metadata": {
+    "generated_at": "2026-03-06 10:39:46",
+    "judge_model": "claude-opus-4-6",
+    "project_id": "prj-studycentral-b06ec571-dev",
+    "location": "us-east5",
+    "markdown_source": "aasthma_az.md",
+    "json_source": "aasthma_az_compact_matrix.json"
+  },
+  "validation_result": {
+    "overall_score": 82,
+    "assessment": "The extraction captures all 22 activities and 6 visits from the Schedule of Activities with correct structure and mostly accurate visit alignment. However, the AQLQ(S)+12 visit mapping is incorrect per the protocol body text, the section references for ACQ-5 and AQLQ(S)+12 cite non-existent section numbers, and the 'optional' flag for conditional assessments like the COVID-19 questionnaire and lab assessments is incorrectly set to 0.",
+    "structure_check": {
+      "status": "PASS",
+      "issues": [
+        {
+          "description": "All 6 visits are defined with correct labels, phases, weeks, and windows. The matrix has 22 rows matching 22 assessments, each with 6 data points matching 6 visits. JSON is technically valid and internally consistent.",
+          "criticality": "MINOR"
+        },
+        {
+          "description": "The section references for ACQ-5 (a11) cite 'Section 8.1.5.1' and AQLQ(S)+12 (a12) cite 'Section 8.1.5.2', but the actual protocol sections are 8.1.6.1 and 8.1.6.2 respectively. The JSON itself acknowledges this mismatch in the referenced_source_text field by noting 'Section 8.1.5.1 not found in provided context.' This is an internal inconsistency — the section_references field says one thing while the referenced_source_text contradicts it.",
+          "criticality": "MINOR"
+        }
+      ]
+    },
+    "coverage_check": {
+      "missing_activities": [],
+      "extra_activities": []
+    },
+    "visit_alignment_errors": [
+      {
+        "activity": "AQLQ(S)+12 (a12)",
+        "description": "The SoA table in the markdown shows X marks at all 6 visits (V0, V1, V2, V3, V4, V5), and the JSON correctly maps this as [1,1,1,1,1,1]. However, the protocol body text in Section 8.1.6.2 explicitly states 'AQLQ(S)+12 must be completed by the subject at weeks of 0, 24 and 48' (i.e., V1, V3, V5 only). The JSON faithfully follows the SoA table, which is the correct approach for SoA extraction, but this discrepancy between the SoA table and the protocol text is worth noting. The SoA table itself appears to show X at all visits, so the JSON is technically correct per the table, but clinically the protocol text limits it to 3 visits. This is a source document inconsistency rather than a JSON extraction error, but it could cause confusion.",
+        "criticality": "MINOR"
+      }
+    ],
+    "symbol_interpretation_errors": [
+      {
+        "activity": "Questionnaire for Asthma Patients during COVID-19 (a21)",
+        "description": "The SoA table shows X only at V0 for this questionnaire. The JSON correctly captures [1,0,0,0,0,0]. However, footnote 'i' states 'Every subject if has a new infected with COVID-19 should answer one time' — meaning it is conditional and could occur at any visit. The JSON marks optional as 0 (not optional), but this is a conditional/event-driven assessment. While the SoA table placement is correctly captured, the optional flag should arguably be 1 to reflect its conditional nature.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "Laboratory assessments within prior 3 months (a18)",
+        "description": "The assessment name includes '(if available in medical records)' which indicates this is conditional/optional data collection, not mandatory. The JSON marks optional as 0 (not optional). This should be flagged as optional since data is only collected if it exists in medical records.",
+        "criticality": "MINOR"
+      },
+      {
+        "activity": "PFT/BPT/PEF/FeNO within prior 3 months (a19)",
+        "description": "Same issue as a18 — the assessment name includes '(if available in medical records)' indicating conditional collection, but optional is set to 0.",
+        "criticality": "MINOR"
+      }
+    ],
+    "semantic_mismatches": [
+      {
+        "activity_id": "a11",
+        "name_in_markdown": "ACQ-5",
+        "name_in_json": "ACQ-5",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a12",
+        "name_in_markdown": "AQLQ(S)+12",
+        "name_in_json": "AQLQ(S)+12",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a16",
+        "name_in_markdown": "Inhale skill score for patient",
+        "name_in_json": "Inhale skill score for patient",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a22",
+        "name_in_markdown": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction",
+        "name_in_json": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction",
+        "criticality": "ACCEPTABLE"
+      },
+      {
+        "activity_id": "a2",
+        "name_in_markdown": "Inclusion and exclusion criteria (with section reference 'Sections 5.2.1 and 5.2.2.2')",
+        "name_in_json": "Inclusion and exclusion criteria (with section references 'Section 5.2.1' and 'Section 5.2.2')",
+        "criticality": "MINOR"
+      }
+    ],
+    "summary": "The JSON extraction is a solid representation of the Schedule of Activities table. All 22 activities and 6 visits are captured with correct names, visit timing, and X-mark mapping. The visit structure (phases, weeks, windows) is accurate. The main issues are: (1) incorrect section references for ACQ-5 and AQLQ(S)+12 (citing 8.1.5.1/8.1.5.2 instead of 8.1.6.1/8.1.6.2), (2) the optional flag is set to 0 for conditional assessments like the COVID-19 questionnaire and lab assessments that are clearly conditional per their footnotes and naming, and (3) a minor section reference discrepancy for inclusion/exclusion criteria (5.2.2.2 in source vs 5.2.2 in JSON). No safety-critical activities are missing, and the visit-to-activity mapping faithfully reflects the SoA table. This extraction is usable as a draft but would benefit from correcting the section references and optional flags.",
+    "score_explanation": {
+      "score_calculation": "100 - 5 (incorrect section references for 2 PRO assessments) - 5 (optional flag incorrectly set for 3 conditional assessments) - 3 (minor section reference discrepancy for inclusion/exclusion) - 5 (AQLQ SoA table vs protocol text discrepancy not flagged) = 82",
+      "rubric_criteria_applied": [
+        {
+          "criteria": "Incorrect section references",
+          "points_deducted": 5,
+          "reason": "ACQ-5 (a11) references Section 8.1.5.1 and AQLQ(S)+12 (a12) references Section 8.1.5.2, but the actual protocol sections are 8.1.6.1 and 8.1.6.2. The JSON even acknowledges this mismatch in the referenced_source_text. This is a data integrity issue that could cause confusion when cross-referencing."
+        },
+        {
+          "criteria": "Optional flag errors for conditional assessments",
+          "points_deducted": 5,
+          "reason": "Three assessments (COVID-19 questionnaire a21, Laboratory assessments a18, PFT/BPT/PEF/FeNO a19) are clearly conditional per their footnotes and naming ('if available in medical records', 'if the patient got COVID-19 infection') but are marked as optional=0 (not optional). This misrepresents the mandatory nature of these assessments."
+        },
+        {
+          "criteria": "Minor section reference discrepancy",
+          "points_deducted": 3,
+          "reason": "The SoA table references 'Sections 5.2.1 and 5.2.2.2' for inclusion/exclusion criteria, but the JSON lists 'Section 5.2.1' and 'Section 5.2.2' (dropping the .2 suffix). This is a minor transcription error."
+        },
+        {
+          "criteria": "SoA table vs protocol text discrepancy for AQLQ not flagged",
+          "points_deducted": 5,
+          "reason": "The SoA table shows AQLQ(S)+12 at all 6 visits, but the protocol body text (Section 8.1.6.2) limits it to weeks 0, 24, and 48 only. While the JSON correctly follows the SoA table, this discrepancy should ideally be noted as an annotation. This is a quality concern for clinical use."
+        }
+      ],
+      "what_lowered_the_score": [
+        "Incorrect section references for ACQ-5 and AQLQ(S)+12 (citing non-existent sections 8.1.5.1 and 8.1.5.2 instead of 8.1.6.1 and 8.1.6.2) cost 5 points",
+        "Optional flag incorrectly set to 0 for 3 conditional assessments (COVID-19 questionnaire, lab assessments, PFT/BPT/PEF/FeNO) cost 5 points",
+        "Minor section reference discrepancy for inclusion/exclusion criteria (5.2.2.2 vs 5.2.2) cost 3 points",
+        "Failure to flag the discrepancy between SoA table and protocol text for AQLQ(S)+12 visit schedule cost 5 points"
+      ],
+      "how_to_improve": [
+        "Fix section references for ACQ-5 from 'Section 8.1.5.1' to 'Section 8.1.6.1' and AQLQ(S)+12 from 'Section 8.1.5.2' to 'Section 8.1.6.2'",
+        "Set optional=1 for conditional assessments: COVID-19 questionnaire (a21), Laboratory assessments (a18), and PFT/BPT/PEF/FeNO (a19)",
+        "Correct the section reference for inclusion/exclusion criteria from 'Section 5.2.2' to 'Section 5.2.2.2' to match the SoA table footnote",
+        "Add an annotation for AQLQ(S)+12 noting the discrepancy between the SoA table (all visits) and protocol text Section 8.1.6.2 (weeks 0, 24, 48 only)"
+      ],
+      "potential_score_if_fixed": 95,
+      "quick_summary": "Fix the incorrect section references for ACQ-5 and AQLQ(S)+12, correct the optional flags for conditional assessments, and flag the AQLQ visit schedule discrepancy between the SoA table and protocol text."
+    }
+  }
+}

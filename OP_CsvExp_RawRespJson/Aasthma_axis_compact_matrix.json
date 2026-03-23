@@ -1,0 +1,1044 @@
+{
+    "metadata": {
+        "protocol_id": "CR176-17",
+        "title": "A randomized, multiple-dose, double blind, placebo controlled, parallel group, multicentric study to evaluate Efficacy and Safety of Beclomethasone Dipropionate Metered Dose Inhaler (Inhalation Aerosol) (0.04mg/INH) in male and/or female subjects with Asthma"
+    },
+    "visits": [
+        {
+            "visit_id": "1",
+            "visit_number": 1,
+            "visit_label": "Visit 1 (Screening, -7 days)",
+            "phase": "Screening Period",
+            "week": null,
+            "window_days": null
+        },
+        {
+            "visit_id": "2",
+            "visit_number": 2,
+            "visit_label": "Visit 2 (Day 0)",
+            "phase": "Screening Period",
+            "week": null,
+            "window_days": null
+        },
+        {
+            "visit_id": "run-in",
+            "visit_number": null,
+            "visit_label": "Run-in Period (Day 1 to Day 14)",
+            "phase": "Run-in Period",
+            "week": null,
+            "window_days": null
+        },
+        {
+            "visit_id": "3",
+            "visit_number": 3,
+            "visit_label": "Visit 3 (Day 15 +1)",
+            "phase": "Treatment Period",
+            "week": null,
+            "window_days": "+1 day"
+        },
+        {
+            "visit_id": "4",
+            "visit_number": 4,
+            "visit_label": "Visit 4 (Day 21 ±1)",
+            "phase": "Treatment Period",
+            "week": 3,
+            "window_days": "±1 day"
+        },
+        {
+            "visit_id": "5",
+            "visit_number": 5,
+            "visit_label": "Visit 5 (Day 42 ±2, End of Study)",
+            "phase": "End of Study",
+            "week": 6,
+            "window_days": "±2 days"
+        }
+    ],
+    "categories": [
+        {
+            "category_id": "c1",
+            "category_name": "Administrative/Eligibility"
+        },
+        {
+            "category_id": "c2",
+            "category_name": "Safety Assessments"
+        },
+        {
+            "category_id": "c3",
+            "category_name": "Efficacy Assessments"
+        },
+        {
+            "category_id": "c4",
+            "category_name": "Study Drug/Medication Management"
+        },
+        {
+            "category_id": "c5",
+            "category_name": "Compliance and Monitoring"
+        }
+    ],
+    "assessments": [
+        {
+            "assessment_id": "a1",
+            "assessment_name": "Informed consent",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Informed consent"
+        },
+        {
+            "assessment_id": "a2",
+            "assessment_name": "Eligibility criteria",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Eligibility criteria"
+        },
+        {
+            "assessment_id": "a3",
+            "assessment_name": "Demography",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Demography"
+        },
+        {
+            "assessment_id": "a4",
+            "assessment_name": "Medical and Medication History",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [
+                "1"
+            ],
+            "footnote_text": [
+                "Medical and medication history will be performed at screening visit only."
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Medical and Medication History1"
+        },
+        {
+            "assessment_id": "a5",
+            "assessment_name": "General & Systemic Examination",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [
+                "2"
+            ],
+            "footnote_text": [
+                "General and Systemic examination includes head, neck, eye, ear, nose, throat, skin & appendages, renal, cardiovascular, pulmonary, reproductive, endocrine, gastrointestinal, nervous system, musculo-skeletal, peripheral vascular and psychiatric."
+            ],
+            "section_references": [
+                "Section 7.2.3"
+            ],
+            "referenced_source_text": [
+                "7.2.3. General and Systemic Evaluation\nA general and systemic examination will be conducted by a physician at each study visit and includes (at a minimum) a thorough examination of Head, Neck, Eye, Ear, Nose, Throat, Skin & Appendages, Renal, Cardiovascular, Pulmonary, Reproductive, Endocrine, Gastrointestinal, Nervous System, Musculoskeletal, Peripheral Vascular system and Psychiatric."
+            ],
+            "source_row_text": "General & Systemic Examination2"
+        },
+        {
+            "assessment_id": "a6",
+            "assessment_name": "Vital signs",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [
+                "3"
+            ],
+            "footnote_text": [
+                "Vital signs include: blood pressure (supine), respiration rate, pulse rate and body temperature in 0F/0C."
+            ],
+            "section_references": [
+                "Section 7.2.2"
+            ],
+            "referenced_source_text": [
+                "7.2.2. Vital Signs\nVital signs (Blood Pressure, Pulse Rate, Body temperature and Respiratory rate) will be recorded at all the visits and at any time at the discretion of the Investigator. Systolic BP will be measured after the subject has rested for at least 5 minutes in supine position."
+            ],
+            "source_row_text": "Vital signs3"
+        },
+        {
+            "assessment_id": "a7",
+            "assessment_name": "Serum Pregnancy Test (for females of child bearing potential)",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Serum Pregnancy Test (for females of child bearing potential)"
+        },
+        {
+            "assessment_id": "a8",
+            "assessment_name": "Urine Pregnancy Test (for females of child bearing potential)",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Urine Pregnancy Test (for females of child bearing potential)"
+        },
+        {
+            "assessment_id": "a9",
+            "assessment_name": "Clinical Laboratory Test",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [
+                "4"
+            ],
+            "footnote_text": [
+                "Haematology panel includes haemoglobin, haematocrit, white blood cell count with differential cell count, red blood cell count and platelets. Serum chemistry panel will include blood urea nitrogen, creatinine, albumin, alkaline phosphatase, total bilirubin, aspartate aminotransferase, alanine aminotransferase random blood sugar, sodium, potassium, and chloride. Serum pregnancy test (for females of child bearing potential) will be done at screening only."
+            ],
+            "section_references": [
+                "Section 7.2.1"
+            ],
+            "referenced_source_text": [
+                "7.2.1. Clinical Laboratory Evaluations\nAll laboratory investigations shall be performed at designated laboratory (NABL Accredited).\nApproximately 15 mL of venous blood for routine tests will be withdrawn at screening and end of study. Additional blood may be withdrawn if deemed necessary.\n1. Hematology Panel: Hemoglobin (Hb%), Hematocrit, White blood cell count (WBC), Total differential count, Red blood cell count (RBC), Platelet count\n2. Renal function tests: BUN, Creatinine\n3. Liver function tests: Albumin, Alkaline phosphatase, Total bilirubin, Aspartate aminotransferase (AST) and Alanine aminotransferase (ALT)\n4. Random blood sugar\n5. Serum electrolytes: Sodium, Potassium and Chloride\n6. Serum pregnancy test (at screening only for females of child bearing potential)\nAdditional laboratory evaluations may be performed, if deemed necessary (for safety reasons), but should be informed to the Medical Manager / CRA and shall be notified to the EC. Any unscheduled lab test required by the Investigator for safety reasons, site specific local laboratory can be approached."
+            ],
+            "source_row_text": "Clinical Laboratory Test4"
+        },
+        {
+            "assessment_id": "a10",
+            "assessment_name": "12 lead ECG",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "12 lead ECG"
+        },
+        {
+            "assessment_id": "a11",
+            "assessment_name": "Chest X-Ray (PA view)",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Chest X-Ray (PA view)"
+        },
+        {
+            "assessment_id": "a12",
+            "assessment_name": "FeNO Estimation",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "FeNO Estimation"
+        },
+        {
+            "assessment_id": "a13",
+            "assessment_name": "FEV1 value recording (through Spirometry)",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "FEV1 value recording (through Spirometry)"
+        },
+        {
+            "assessment_id": "a14",
+            "assessment_name": "Bronchodilator/Reversibility test",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Bronchodilator/ Reversibility test"
+        },
+        {
+            "assessment_id": "a15",
+            "assessment_name": "Placebo Canister Dispensing (for Run-in period)",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Placebo Canister Dispensing (for Run-in period)"
+        },
+        {
+            "assessment_id": "a16",
+            "assessment_name": "Collection of Placebo Canister given in run-in Period",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Collection of Placebo Canister given in run-in Period"
+        },
+        {
+            "assessment_id": "a17",
+            "assessment_name": "Rescue Medication Dispensing",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Rescue Medication Dispensing"
+        },
+        {
+            "assessment_id": "a18",
+            "assessment_name": "Collection of rescue medication canister",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Collection of rescue medication canister"
+        },
+        {
+            "assessment_id": "a19",
+            "assessment_name": "Subject Diary Card Dispensing",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Subject Diary Card Dispensing"
+        },
+        {
+            "assessment_id": "a20",
+            "assessment_name": "Placebo Administration (in Run-in Period)",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Placebo Administration (in Run-in Period)"
+        },
+        {
+            "assessment_id": "a21",
+            "assessment_name": "Subject Diary Card Compliance",
+            "category_id": "c5",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Subject Diary Card Compliance"
+        },
+        {
+            "assessment_id": "a22",
+            "assessment_name": "Placebo administration compliance (Run-in Period)",
+            "category_id": "c5",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Placebo administration compliance (Run-in- Period)"
+        },
+        {
+            "assessment_id": "a23",
+            "assessment_name": "Randomization",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Randomization"
+        },
+        {
+            "assessment_id": "a24",
+            "assessment_name": "Study Drug Dispensing (for Treatment period)",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Study Drug Dispensing (for Treatment period)"
+        },
+        {
+            "assessment_id": "a25",
+            "assessment_name": "Study Drug Administration",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Study Drug Administration"
+        },
+        {
+            "assessment_id": "a26",
+            "assessment_name": "Collection of Study Drug Canister",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Collection of Study Drug Canister"
+        },
+        {
+            "assessment_id": "a27",
+            "assessment_name": "Collection of Subject Diary",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Collection of Subject Diary"
+        },
+        {
+            "assessment_id": "a28",
+            "assessment_name": "Concomitant Medication Check",
+            "category_id": "c5",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Concomitant Medication Check"
+        },
+        {
+            "assessment_id": "a29",
+            "assessment_name": "Adverse event recording",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 8.0"
+            ],
+            "referenced_source_text": [
+                "8.0 ADVERSE EVENTS\n8.1. Definitions\nThe following International Conference on Harmonization of Technical Requirements for Registration of Pharmaceuticals for Human Use (ICH) AE definitions apply to this study:\nAdverse Event: An AE means any untoward medical occurrence associated with the use of a drug in humans, whether or not considered drug related.\nSerious Adverse Event: An SAE, experience or reaction, is any untoward medical occurrence (whether considered to be related to study drug or not) that at any dose:\n- Results in death.\n- Is life-threatening (the patient is at a risk of death at the time of the event; it does not refer to an event which hypothetically might have caused death if it were more severe).\n- Requires in patient hospitalization or prolongation of existing hospitalization.\n- Results in persistent or significant incapacity or substantial disruption of the ability to conduct normal life functions.\n- Results in a congenital abnormality/birth defect.\n- Other: Medically significant events, which do not meet any of the criteria above, but may jeopardize the patient and may require medical or surgical intervention to prevent one of the other serious outcomes listed in the definition above.... [truncated]"
+            ],
+            "source_row_text": "Adverse event recording"
+        },
+        {
+            "assessment_id": "a30",
+            "assessment_name": "Asthma Control Test Questionnaire",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Asthma Control Test Questionnaire"
+        },
+        {
+            "assessment_id": "a31",
+            "assessment_name": "Investigator's Global Evaluation",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Investigator's Global Evaluation"
+        }
+    ],
+    "matrix": [
+        {
+            "assessment_id": "a1",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a2",
+            "data": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a3",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a4",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a5",
+            "data": [
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a6",
+            "data": [
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a7",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a8",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a9",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a10",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a11",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a12",
+            "data": [
+                1,
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a13",
+            "data": [
+                1,
+                1,
+                0,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a14",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a15",
+            "data": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a16",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a17",
+            "data": [
+                0,
+                1,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a18",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a19",
+            "data": [
+                0,
+                1,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a20",
+            "data": [
+                0,
+                0,
+                1,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                "One inhalation two times daily from Day 1 to Day 14",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a21",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a22",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a23",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a24",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a25",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                "One inhalation two times daily from Day 15 to Day 42",
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a26",
+            "data": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a27",
+            "data": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a28",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a29",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a30",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a31",
+            "data": [
+                0,
+                0,
+                0,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+================================================================================
+VALIDATION REPORT
+================================================================================
+
+Generated: 2026-03-06 10:37:32
+Judge Model: claude-opus-4-6
+GCP Project: prj-studycentral-b06ec571-dev
+Region: us-east5
+
+Markdown Source: aasthma_az.md
+JSON Source: aasthma_az_compact_matrix.json
+
+OVERALL SCORE: 82/100
+Assessment: GOOD
+
+ASSESSMENT:
+The extraction captures all 22 activities and 6 visits from the Schedule of Activities with correct structure and mostly accurate visit alignment. However, the AQLQ(S)+12 visit mapping has a clinically significant error (marked at all 6 visits when the SoA and protocol text indicate a more selective schedule), and the section reference numbering is inconsistent with the source document.
+
+--------------------------------------------------------------------------------
+STRUCTURE CHECK
+--------------------------------------------------------------------------------
+Status: PASS
+Issues Found: 3
+  [MINOR] The JSON is well-formed with 6 visits matching the SoA table, 22 assessments, and a 22x6 matrix. Visit count matches matrix column count. All required fields are present and internally consistent.
+  [MINOR] The section references for ACQ-5 and AQLQ(S)+12 cite 'Section 8.1.5.1' and 'Section 8.1.5.2' respectively, but the actual protocol sections are 8.1.6.1 and 8.1.6.2. The JSON acknowledges this mismatch in the referenced_source_text field by noting 'Section 8.1.5.1 not found... Closest match is Section 8.1.6.1', which is transparent but the section_references field itself still contains the incorrect number from the SoA table.
+  [MINOR] The SoA table in the source references 'Sections 5.2.1 and 5.2.2.2' for inclusion/exclusion criteria, but the JSON lists 'Section 5.2.1' and 'Section 5.2.2'. The source table itself says '5.2.2.2' which appears to be a typo in the original document (the actual section is 5.2.2). The JSON's correction is reasonable.
+
+--------------------------------------------------------------------------------
+COVERAGE CHECK
+--------------------------------------------------------------------------------
+Missing Activities: None
+Extra Activities: None
+
+--------------------------------------------------------------------------------
+VISIT ALIGNMENT
+--------------------------------------------------------------------------------
+Errors Found: 2
+  [MAJOR] The SoA table shows X marks at all 6 visits (V0 through V5), and the JSON correctly reflects this with [1,1,1,1,1,1]. However, the protocol body text in Section 8.1.6.2 explicitly states 'AQLQ(S)+12 must be completed by the subject at weeks of 0, 24 and 48' — meaning only V1, V3, and V5. There is a discrepancy between the SoA table and the protocol text. The JSON follows the SoA table, which is the primary source for this extraction, but this inconsistency should be flagged. The SoA table clearly shows X at all visits, so the JSON is technically correct per the table, but the protocol text contradicts this for V0, V2, and V4.
+  [MINOR] The SoA table shows no X at V0 and X at V1, V2, V3, V5 (not V4). The JSON correctly captures [0,1,1,1,0,1]. This is correct.
+
+--------------------------------------------------------------------------------
+SYMBOL INTERPRETATION
+--------------------------------------------------------------------------------
+Errors Found: 7
+  [MINOR] SoA shows X only at V0. JSON shows [1,0,0,0,0,0]. Correct — 1 X mark matches.
+  [MINOR] SoA shows X at all 6 visits (V0-V5). JSON shows [1,1,1,1,1,1]. Correct — 6 X marks match.
+  [MAJOR] SoA table shows X at all 6 visits (V0-V5). JSON shows [1,1,1,1,1,1]. This matches the table. However, as noted in visit alignment, the protocol text says only weeks 0, 24, and 48. The JSON follows the table which is the correct approach for SoA extraction, but the discrepancy is notable.
+  [MINOR] SoA shows X at V0 and V5 only. JSON shows [1,0,0,0,0,1]. Correct — 2 X marks match.
+  [MINOR] SoA shows X at V0, V2, V3, V5 (not V1 or V4). JSON shows [1,0,1,1,0,1]. Correct — 4 X marks match.
+  [MINOR] SoA shows X at V0, V2, V3, V5 (not V1 or V4). JSON shows [1,0,1,1,0,1]. Correct — 4 X marks match.
+  [MINOR] SoA shows X only at V0. JSON shows [1,0,0,0,0,0]. Correct — 1 X mark matches. Note: footnote i clarifies this is conditional on COVID-19 infection and can be answered once per new infection, but the table placement at V0 is correctly captured.
+
+--------------------------------------------------------------------------------
+SEMANTIC CONSISTENCY
+--------------------------------------------------------------------------------
+Mismatches Found: 5
+  [ACCEPTABLE] a11: 'ACQ-5' -> 'ACQ-5'
+  [ACCEPTABLE] a12: 'AQLQ(S)+12' -> 'AQLQ(S)+12'
+  [ACCEPTABLE] a16: 'Inhale skill score for patient' -> 'Inhale skill score for patient'
+  [ACCEPTABLE] a22: 'Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction' -> 'Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction'
+  [ACCEPTABLE] a18: 'Laboratory assessments within prior 3 months (if available in medical records) h' -> 'Laboratory assessments within prior 3 months (if available in medical records)'
+
+--------------------------------------------------------------------------------
+SUMMARY
+--------------------------------------------------------------------------------
+The JSON extraction is a solid representation of the Schedule of Activities table. All 22 activities and 6 visits are captured with correct names, footnotes, and section references. The visit-by-visit matrix is accurate for 21 of 22 activities when compared against the SoA table. The main concern is the AQLQ(S)+12 assessment: while the JSON correctly follows the SoA table (X at all 6 visits), the protocol body text explicitly limits this to weeks 0, 24, and 48 only — creating a protocol-internal inconsistency that the extraction does not resolve or flag. The section reference numbering discrepancy (8.1.5.x vs 8.1.6.x) is transparently handled. Overall, this extraction would be usable for clinical operations with a note about the AQLQ(S)+12 schedule discrepancy.
+
+--------------------------------------------------------------------------------
+SCORE EXPLANATION
+--------------------------------------------------------------------------------
+Calculation: 100 - 10 (AQLQ(S)+12 protocol text vs SoA table discrepancy not resolved — potential for incorrect visit scheduling of a key PRO endpoint) - 3 (section reference numbering inconsistency) - 5 (optional field not used for conditional assessments like COVID-19 questionnaire and lab assessments marked 'if available') = 82
+
+Rubric Criteria Applied:
+  -10 points: Visit timing ambiguity for efficacy assessment
+    Reason: AQLQ(S)+12 is a key secondary PRO endpoint. The SoA table shows X at all 6 visits, but protocol Section 8.1.6.2 explicitly states it should be completed at weeks 0, 24, and 48 only. The JSON follows the table (which is the correct extraction approach), but does not flag or annotate this discrepancy. Sites could perform the assessment at wrong visits (V0, V2, V4) based on this extraction, or miss it at the correct visits if they follow the protocol text instead.
+  -3 points: Minor structural issues - section references
+    Reason: Section references for ACQ-5 and AQLQ(S)+12 cite 8.1.5.1 and 8.1.5.2 (from the SoA table) but the actual protocol sections are 8.1.6.1 and 8.1.6.2. The JSON transparently notes this in referenced_source_text but the section_references field contains the incorrect numbers.
+  -5 points: Optional field usage for conditional assessments
+    Reason: The COVID-19 questionnaire (a21) is conditional — only for patients with COVID-19 infection per footnote i. It is marked optional=0 in the JSON. Similarly, laboratory assessments (a18) and PFT/BPT/PEF/FeNO (a19) are qualified as 'if available in medical records' but marked optional=0. These should arguably be marked optional=1 or have annotations explaining their conditional nature.
+
+What Lowered the Score:
+  - AQLQ(S)+12 visit schedule discrepancy between SoA table and protocol text is not resolved or annotated, costing 10 points. This is a key PRO endpoint and incorrect scheduling could affect data quality.
+  - Section reference numbering inconsistency (8.1.5.x vs 8.1.6.x) is a minor but real issue, costing 3 points.
+  - Conditional assessments (COVID-19 questionnaire, lab assessments 'if available') are not properly flagged as optional/conditional, costing 5 points.
+
+How to Improve:
+  - Add an annotation to AQLQ(S)+12 (a12) noting the discrepancy between the SoA table (all visits) and protocol text Section 8.1.6.2 (weeks 0, 24, 48 only). Consider adjusting the matrix to match the protocol text or flagging for sponsor clarification.
+  - Correct section_references for ACQ-5 to 'Section 8.1.6.1' and AQLQ(S)+12 to 'Section 8.1.6.2' to match the actual protocol section numbers.
+  - Mark COVID-19 questionnaire (a21) as optional=1 with annotation explaining it is conditional on COVID-19 infection status.
+  - Mark laboratory assessments (a18) and PFT/BPT/PEF/FeNO (a19) as optional=1 or add annotations noting these are collected only 'if available in medical records'.
+
+Potential Score if Fixed: 95/100
+
+Quick Take: The main fix needed is resolving the AQLQ(S)+12 visit schedule discrepancy and properly flagging conditional assessments as optional.
+
+================================================================================
+END OF REPORT
+================================================================================

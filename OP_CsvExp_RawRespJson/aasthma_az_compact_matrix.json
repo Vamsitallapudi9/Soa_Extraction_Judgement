@@ -1,0 +1,800 @@
+{
+    "metadata": {
+        "protocol_id": "D589BC00027",
+        "title": "CARE FOR ALL: Change Asthma Clinical Practice through Guideline Education and Implementation For All Patients with Asthma: an Evaluation of an Asthma Quality Improvement Program"
+    },
+    "visits": [
+        {
+            "visit_id": "v0",
+            "visit_number": 0,
+            "visit_label": "V0",
+            "phase": "Baseline Period",
+            "week": -12,
+            "window_days": "±7"
+        },
+        {
+            "visit_id": "v1",
+            "visit_number": 1,
+            "visit_label": "V1",
+            "phase": "Intervention Period",
+            "week": 0,
+            "window_days": "±14"
+        },
+        {
+            "visit_id": "v2",
+            "visit_number": 2,
+            "visit_label": "V2",
+            "phase": "Intervention Period",
+            "week": 12,
+            "window_days": "±7"
+        },
+        {
+            "visit_id": "v3",
+            "visit_number": 3,
+            "visit_label": "V3",
+            "phase": "Intervention Period",
+            "week": 24,
+            "window_days": "±7"
+        },
+        {
+            "visit_id": "v4",
+            "visit_number": 4,
+            "visit_label": "V4",
+            "phase": "Intervention Period",
+            "week": 36,
+            "window_days": "±7"
+        },
+        {
+            "visit_id": "v5",
+            "visit_number": 5,
+            "visit_label": "V5 (Study completion/ withdrawal)",
+            "phase": "Intervention Period",
+            "week": 48,
+            "window_days": "±7"
+        }
+    ],
+    "categories": [
+        {
+            "category_id": "c1",
+            "category_name": "General Procedures"
+        },
+        {
+            "category_id": "c2",
+            "category_name": "Effectiveness Assessments"
+        },
+        {
+            "category_id": "c3",
+            "category_name": "Patient Reported Outcomes"
+        },
+        {
+            "category_id": "c4",
+            "category_name": "Clinical Assessments"
+        }
+    ],
+    "assessments": [
+        {
+            "assessment_id": "a1",
+            "assessment_name": "Informed consent",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "a"
+            ],
+            "footnote_text": [
+                "Informed consent must be conducted prior to performing any study procedures including data collection."
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Informed consent a"
+        },
+        {
+            "assessment_id": "a2",
+            "assessment_name": "Inclusion and exclusion criteria",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 5.2.1",
+                "Section 5.2.2"
+            ],
+            "referenced_source_text": [
+                "5.2.1   Patient Inclusion Criteria\nParticipants are eligible to be included in the study only if all of the following criteria apply:\n1. Participant must be 14 years of age or older at the time of signing the informed consent.\n2. Physician-confirmed asthma diagnosis with documented evidence of variable expiratory airflow limitation (e.g. from bronchodilator reversibility testing or other test)\n3. Participating patients and/or their legally authorised representative must provide signed and dated written informed consent form prior to any study specific procedures.",
+                "5.2.2   Patient Exclusion Criteria\nPatients are excluded from the study if any of the following criteria apply:\n1. Previous diagnosis of chronic obstructive pulmonary disease (COPD) or other clinically relevant chronic respiratory disease other than asthma\n2. Any significant disease or disorder (e.g. cardiovascular, pulmonary other than asthma, gastrointestinal, hepatic, renal, neurological, musculoskeletal, endocrine, metabolic, malignant, psychiatric, major physical impairment) which, in the opinion of the investigator, may either put the patient at risk because of participation in the study, or may influence the results of the study, or the patient's ability to participate in the study\n3. Disease or condition other than asthma that requires treatment with systemic or oral steroids\n4. Participation in another clinical study with an Investigational Product administered in the last 3 months prior to Visit 1."
+            ],
+            "source_row_text": "Inclusion and exclusion criteria"
+        },
+        {
+            "assessment_id": "a3",
+            "assessment_name": "Demographics",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "b"
+            ],
+            "footnote_text": [
+                "Demographic includes patient age, gender, race, ethnicity and"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Demographics b"
+        },
+        {
+            "assessment_id": "a4",
+            "assessment_name": "Vital Sign",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "c"
+            ],
+            "footnote_text": [
+                "Vital signs include body mass index (BMI, calculation by height and weight)"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Vital Sign c"
+        },
+        {
+            "assessment_id": "a5",
+            "assessment_name": "Subject status",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "d"
+            ],
+            "footnote_text": [
+                "Subject Status education level, family monthly income, job, residence (urban communities or rural villages), etc"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Subject status d"
+        },
+        {
+            "assessment_id": "a6",
+            "assessment_name": "Smoking status",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "e"
+            ],
+            "footnote_text": [
+                "Smoking status include current smoker or stopping smoking or restarting smoking, smoking pack-years"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Smoking status e"
+        },
+        {
+            "assessment_id": "a7",
+            "assessment_name": "Medical history (comorbidities) and medications",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "f"
+            ],
+            "footnote_text": [
+                "Asthma related comorbidities, including allergic history, rhinitis, chronic rhinosinusitis, nasosinusitis, gastroesophageal reflux disease, obesity, obstructive sleep apnea, depression, anxiety, eczema, and atopic dermatitis according to ICD-10-CM. Medication includes drugs administered for these asthma related comorbidities within 4 weeks before enrolment"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Medical history (comorbidities) and medications f"
+        },
+        {
+            "assessment_id": "a8",
+            "assessment_name": "Asthma history & related treatment",
+            "category_id": "c1",
+            "optional": 0,
+            "footnote_ids": [
+                "g"
+            ],
+            "footnote_text": [
+                "Historical data, e.g., the first diagnosed date of asthma and total asthma exacerbation, total number of prescription of systemic glucocorticoid treatment for at least 3 days or emergence visit or hospitalization due to asthma exacerbations during previous 12 months (an emergency room visit due to asthma that required use of systemic corticosteroids or hospitalization due to asthma), home PEF availability, asthma symptoms, severity class evaluated by self-assessment, asthma control level, first asthma-diagnose hospital and Tiers level, hospital numbers for asthma clinic visit in past 12month, medical insurance category, Patient's expectation for asthma treatment, etc"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Asthma history & related treatment g"
+        },
+        {
+            "assessment_id": "a9",
+            "assessment_name": "Severe asthma exacerbation",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Severe asthma exacerbation"
+        },
+        {
+            "assessment_id": "a10",
+            "assessment_name": "Hospitalization due to asthma exacerbation since last visit",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 8.1.4"
+            ],
+            "referenced_source_text": [
+                "8.1.4   Hospitalization due to Exacerbations\nHospitalization due to asthma exacerbation is defined as deterioration of asthma that requires a medical intervention as described below:\n•  A hospital admission.\nAnd\n•  Prescription with one or more of the following medications to treat asthma symptoms worsening:\n− Systemic corticosteroids\n− Nebulized SABA or SAMA or SABA/SAMA combination\n− Theophylline (injection)\n− New prescription of ICS or increased dose of ICS for at least 3 days (nebulized or inhaled)"
+            ],
+            "source_row_text": "Hospitalization due to asthma exacerbation since last visit"
+        },
+        {
+            "assessment_id": "a11",
+            "assessment_name": "ACQ-5",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 8.1.5.1"
+            ],
+            "referenced_source_text": [
+                "Section 8.1.5.1 not found in provided context. Closest match is Section 8.1.6.1:\n8.1.6.1 Asthma Control Questionnaire-5 (ACQ-5)\nChange from baseline in the proportion of patients with well-controlled asthma rate evaluated by ACQ-5, change from baseline in ACQ-5 score and distribution of asthma control status evaluated by ACQ-5 will be evaluated.\nThe ACQ-5 is a shortened version of the full 7-item ACQ (Juniper et al 1999) that assesses asthma symptoms (night-time awakening, symptoms on awakening, activity limitation, shortness of breath, and wheezing) but omits the FEV1 measurement and SABA use from the original ACQ assessment. Patients are asked to recall how their asthma has been during the previous week by responding to 5 symptom questions. Questions are weighted equally and scored from 0 (totally controlled) to 6 (severely uncontrolled). The mean ACQ-5 score is the mean of the responses. Mean scores of ≤0.75 indicate well controlled asthma, scores between >0.75 and <1.5 indicate partly controlled asthma, and a score ≥1.5 indicates not well controlled asthma (Juniper et al 2006). Individual changes of ≥0.5 are considered to be clinically meaningful (Juniper et al 2005).\nThe ACQ-5 will be administered to participants at baseline (week -12), week 0, week 12, week 24, week 36, and week 48 and entered into the EDC. ACQ-5 must be completed by the participant at each visit (weeks of 0, 12, 24, 36, and 48) prior to any other study procedure."
+            ],
+            "source_row_text": "ACQ-5"
+        },
+        {
+            "assessment_id": "a12",
+            "assessment_name": "AQLQ(S)+12",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 8.1.5.2"
+            ],
+            "referenced_source_text": [
+                "Section 8.1.5.2 not found in provided context. Closest match is Section 8.1.6.2:\n8.1.6.2 Asthma Quality of Life Questionnaire (+12) AQLQ(S)+12\nThe AQLQ(S)+12 (Juniper et al 1992, Juniper et al 2005) is a PRO that measures the health-related quality of life experienced by asthma patients 12 years old and above. The questionnaire comprises 32 items in 4 separate domains (symptoms, activity limitations, emotional function, and environmental stimuli). Patients are asked to recall their experiences during the previous 2 weeks before each visit and to score each of the questions on a 7-point scale ranging from 7 (no impairment) to 1 (severe impairment). The overall score is calculated as the mean response to all questions. The 4 individual domain scores are the means of the responses to the questions in each of the domains. Individual AQLQ(s)+12 total or domain score changes of ≥0.5 are considered clinically meaningful (Juniper et al 1994).\nA validated Chinese version of AQLQ(S) +12 will be used. AQLQ(S)+12 must be completed by the subject at weeks of 0, 24 and 48, after the ACQ-5 evaluation, prior to other study procedures."
+            ],
+            "source_row_text": "AQLQ(S)+12"
+        },
+        {
+            "assessment_id": "a13",
+            "assessment_name": "PFT",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "PFT"
+        },
+        {
+            "assessment_id": "a14",
+            "assessment_name": "MARS-A questionnaire",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "MARS-A questionnaire"
+        },
+        {
+            "assessment_id": "a15",
+            "assessment_name": "Questionnaire of asthma knowledge for patient",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Questionnaire of asthma knowledge for patient"
+        },
+        {
+            "assessment_id": "a16",
+            "assessment_name": "Inhale skill score for patient",
+            "category_id": "c2",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Inhale skill score for patient"
+        },
+        {
+            "assessment_id": "a17",
+            "assessment_name": "Patient's expectation for asthma treatment",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Patient's expectation for asthma treatment"
+        },
+        {
+            "assessment_id": "a18",
+            "assessment_name": "Laboratory assessments within prior 3 months (if available in medical records)",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [
+                "h"
+            ],
+            "footnote_text": [
+                "Clinical laboratory testing data include CBC with differentiation, blood gas analysis (pH, SaO2, PaO2, PaCO2, and HCO3-); C-reactive protein; skin allegen prick, total IgE or specific IgE"
+            ],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Laboratory assessments within prior 3 months (if available in medical records) h"
+        },
+        {
+            "assessment_id": "a19",
+            "assessment_name": "PFT/BPT/PEF/FeNO within prior 3 months (if available in medical records)",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "PFT/BPT/PEF/FeNO within prior 3 months (if available in medical records)"
+        },
+        {
+            "assessment_id": "a20",
+            "assessment_name": "Medical records on asthma related assessment and treatment",
+            "category_id": "c4",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [],
+            "referenced_source_text": [],
+            "source_row_text": "Medical records on asthma related assessment and treatment"
+        },
+        {
+            "assessment_id": "a21",
+            "assessment_name": "Questionnaire for Asthma Patients during COVID-19",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [
+                "i"
+            ],
+            "footnote_text": [
+                "If the patient got COVID-19 infection, then answer the questionnaire, the uninfected patients are not necessary to response. Every subject if has a new infected with COVID-19 should answer one time."
+            ],
+            "section_references": [
+                "Section 8.1.9"
+            ],
+            "referenced_source_text": [
+                "8.1.9  Questionnaire for Asthma Patients during COVID-19\nThe design of the questionnaire for Asthma patients during COVID-19 refers to the Chinese Cough Alliance \"COVID-19 Infection Cough Characteristics and Prognosis Survey Version 1.0\" (released in January 2023). If the patient got COVID-19 infection, then answer the questionnaire, the uninfected patients are not necessary to response. Every subject if has a new infected with COVID-19 should answer one time."
+            ],
+            "source_row_text": "Questionnaire for Asthma Patients during COVID-19 i"
+        },
+        {
+            "assessment_id": "a22",
+            "assessment_name": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction",
+            "category_id": "c3",
+            "optional": 0,
+            "footnote_ids": [],
+            "footnote_text": [],
+            "section_references": [
+                "Section 6.1.2.3"
+            ],
+            "referenced_source_text": [
+                "6.1.2.3 Guideline Implementation Performance Assessment with Feedback and Adjustment\nGuideline implementation performance will be monthly assessed based on pre-defined key performance indicator (KPI).\nThe guideline implementation performance will be evaluated based on the following 6 checkpoints for each participating participant's visit.\n1. Whether or not the pulmonologist or the specialist nurse has assessed the patient's symptom control over the past 4 weeks\n2. Whether or not the pulmonologist or the specialist nurse has watched the patient using their inhaler and educate the technique\n3. Whether or not the pulmonologist has a discussion about treatment adherence\n4. Whether or not the pulmonologist has developed or reviewed the written asthma action plan\n5. Whether or not the pulmonologist has reduced the dosage of asthma treatment? If yes, whether or not the patient had a PFT before dosage reduction?\n6. Whether or not the pulmonologist has provided the treatment with ICS-containing medication\nDuring the study, the first 5 questions will be evaluated by participating patients with a questionnaire after his/her visit to the pulmonologist(include nurses). The last question will be checked based on the treatment options.\nThe proportion of each checkpoint achievement will be calculated at department level. identifying where the improvement and the issue might be, to facilitate the future education/training more targeted. The criteria of KPIs will be reviewed by the scientific steering committee (see section 6.1.2.4).\nThe regular feedback on hospital-level guideline implementation performance will be provided to The PI of respiratory departments and national principal investigators. If the guideline implementation performance is not satisfying, the scientific steering committee will lead the discussion with the director of respiratory department on root cause analyses, and provide guidance/instruction for improvement plan."
+            ],
+            "source_row_text": "Patient evaluation on whose pulmonologists 1. assess symptom control, 2. watch the patient using their inhaler, educate their technique, 3. have a discussion about adherence, 4. develop or review the written asthma action plan, provide patient education, 5. had a PFT before dosage reduction"
+        }
+    ],
+    "matrix": [
+        {
+            "assessment_id": "a1",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a2",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a3",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a4",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a5",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a6",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a7",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a8",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a9",
+            "data": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a10",
+            "data": [
+                0,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a11",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a12",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a13",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a14",
+            "data": [
+                1,
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a15",
+            "data": [
+                1,
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a16",
+            "data": [
+                0,
+                1,
+                1,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a17",
+            "data": [
+                1,
+                0,
+                1,
+                1,
+                0,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a18",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a19",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a20",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a21",
+            "data": [
+                1,
+                0,
+                0,
+                0,
+                0,
+                0
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "assessment_id": "a22",
+            "data": [
+                1,
+                1,
+                1,
+                1,
+                1,
+                1
+            ],
+            "annotations": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null
+            ]
+        }
+    ]
+}

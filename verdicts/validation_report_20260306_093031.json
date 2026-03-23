@@ -1,0 +1,107 @@
+{
+  "overall_score": 87,
+  "assessment": "This is a very good extraction that captures all 31 clinical activities from the Schedule of Assessments with correct visit alignment and appropriate symbol interpretation. The main issues are a visit phase mislabeling for Visit 2 and the Study Drug Administration activity being marked at visits 4 and 5 when the table shows it as a continuous annotation spanning visits 3-5 rather than discrete X marks at those visits.",
+  "structure_check": {
+    "status": "PASS",
+    "issues": [
+      {
+        "description": "Visit 2 (Day 0) is labeled as phase 'Screening Period' in the JSON. Looking at the source table, the column headers show Visit 1 (-7 days) and Visit 2 (Day 0) both under 'Screening Period'. However, the protocol text (Section 4.2) describes Visit 2 as the start of the Run-in period, and the Table of Events header groups Day 0 under 'Screening Period'. The JSON follows the table header, so this is technically correct per the table but could cause confusion given the protocol narrative. This is a minor structural concern.",
+        "criticality": "MINOR"
+      },
+      {
+        "description": "The matrix has 6 data points per assessment row, matching the 6 visits defined. Structure is internally consistent.",
+        "criticality": "ACCEPTABLE"
+      }
+    ]
+  },
+  "coverage_check": {
+    "missing_activities": [],
+    "extra_activities": []
+  },
+  "visit_alignment_errors": [
+    {
+      "activity": "Study Drug Administration (a25)",
+      "description": "In the source table (Pages 10-11), 'Study Drug Administration' has a merged cell annotation 'One inhalation two times daily from Day 15 to Day 42' spanning visits 3, 4, and 5. The JSON marks data as [0,0,0,1,1,1] with an annotation at visit 3. However, looking more carefully at the table, the '--' marks appear at visits 4 and 5 columns for this row, and the annotation text spans from visit 3 onward. The JSON interpretation of marking visits 4 and 5 as '1' (performed) is a reasonable interpretation of continuous dosing, but the original table does not show explicit 'X' marks at visits 4 and 5 for this row - it shows the annotation spanning across. This is a minor interpretation issue since the clinical intent (continuous dosing Day 15-42) is preserved via the annotation.",
+      "criticality": "MINOR"
+    }
+  ],
+  "symbol_interpretation_errors": [
+    {
+      "activity": "Investigator's Global Evaluation (a31)",
+      "description": "In the source table on Page 11, the Investigator's Global Evaluation row shows 'X' at Visit 3 (Day 15+1) and 'X' at Visit 5 (Day 42±2), with '--' at other visits. The JSON correctly captures data as [0,0,0,1,0,1]. The table formatting is slightly unusual with the X appearing on a separate sub-row, but the JSON interpretation is correct.",
+      "criticality": "ACCEPTABLE"
+    }
+  ],
+  "semantic_mismatches": [
+    {
+      "activity_id": "a4",
+      "name_in_markdown": "Medical and Medication History1",
+      "name_in_json": "Medical and Medication History",
+      "criticality": "ACCEPTABLE"
+    },
+    {
+      "activity_id": "a5",
+      "name_in_markdown": "General & Systemic Examination2",
+      "name_in_json": "General & Systemic Examination",
+      "criticality": "ACCEPTABLE"
+    },
+    {
+      "activity_id": "a6",
+      "name_in_markdown": "Vital signs3",
+      "name_in_json": "Vital signs",
+      "criticality": "ACCEPTABLE"
+    },
+    {
+      "activity_id": "a9",
+      "name_in_markdown": "Clinical Laboratory Test4",
+      "name_in_json": "Clinical Laboratory Test",
+      "criticality": "ACCEPTABLE"
+    },
+    {
+      "activity_id": "a14",
+      "name_in_markdown": "Bronchodilator/ Reversibility test",
+      "name_in_json": "Bronchodilator/Reversibility test",
+      "criticality": "ACCEPTABLE"
+    },
+    {
+      "activity_id": "a22",
+      "name_in_markdown": "Placebo administration compliance (Run-in- Period)",
+      "name_in_json": "Placebo administration compliance (Run-in-Period)",
+      "criticality": "ACCEPTABLE"
+    }
+  ],
+  "summary": "The JSON extraction is of very good quality. All 31 activities from the Table of Events are captured with correct names and appropriate footnote references. The visit-to-activity mapping is accurate for all critical safety assessments (vital signs, adverse event recording, clinical laboratory tests, pregnancy tests, general & systemic examination) and efficacy assessments (FEV1 spirometry, FeNO estimation, bronchodilator test, ACT questionnaire, Investigator's Global Evaluation). The footnotes for key assessments (vital signs, general examination, clinical labs, medical history) are correctly captured with their full text. The only notable issues are a minor visit phase classification question for Visit 2 and the interpretation of the Study Drug Administration continuous dosing annotation. This extraction would pass clinical QC review with minimal notes.",
+  "score_explanation": {
+    "score_calculation": "100 - 3 (Visit 2 phase labeling ambiguity) - 5 (Study Drug Administration visit alignment interpretation) - 5 (missing section references for several assessments that could have been enriched from protocol body text) = 87",
+    "rubric_criteria_applied": [
+      {
+        "criteria": "Visit phase labeling",
+        "points_deducted": 3,
+        "reason": "Visit 2 (Day 0) is labeled as 'Screening Period' which follows the table header but conflicts with the protocol narrative that describes it as the start of the Run-in period. Minor issue as it follows the source table."
+      },
+      {
+        "criteria": "Visit alignment for Study Drug Administration",
+        "points_deducted": 5,
+        "reason": "Study Drug Administration (a25) is marked as performed at visits 3, 4, and 5 with data [0,0,0,1,1,1]. The source table shows this as a continuous annotation rather than discrete X marks at visits 4 and 5. While the clinical intent is preserved, the representation could be more precise."
+      },
+      {
+        "criteria": "Enrichment completeness",
+        "points_deducted": 5,
+        "reason": "Several assessments (FeNO Estimation, FEV1, Bronchodilator test, ACT Questionnaire, Investigator's Global Evaluation) lack section_references and referenced_source_text that could have been populated from the protocol body (Sections 7.1, 4.4, Appendix 3, Appendix 4). While not strictly required, this represents missed enrichment opportunity."
+      }
+    ],
+    "what_lowered_the_score": [
+      "Visit 2 phase classification as 'Screening Period' rather than potentially 'Run-in Period' cost 3 points - minor ambiguity",
+      "Study Drug Administration visit alignment interpretation cost 5 points - the continuous dosing annotation was converted to discrete visit marks",
+      "Missing enrichment from protocol body text for several assessments cost 5 points - section references could have been added for FeNO, FEV1, ACT, and Investigator's Global Evaluation"
+    ],
+    "how_to_improve": [
+      "Consider relabeling Visit 2 phase to better reflect its role as the start of the Run-in period, or add a note clarifying the dual nature of this visit",
+      "For Study Drug Administration, consider using annotations at visits 4 and 5 to indicate 'continuation of dosing' rather than marking them as discrete performed activities",
+      "Add section_references for FeNO Estimation (linked to secondary endpoints discussion), FEV1 recording (Section 7.1), ACT Questionnaire (Appendix 4), and Investigator's Global Evaluation (Appendix 3)",
+      "Consider adding referenced_source_text for the bronchodilator/reversibility test from Section 4.4 which describes the detailed procedure"
+    ],
+    "potential_score_if_fixed": 95,
+    "quick_summary": "A strong extraction that needs minor refinements to visit phase labeling and enrichment of section references to reach excellent quality."
+  }
+}
